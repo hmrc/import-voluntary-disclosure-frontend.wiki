@@ -6,9 +6,10 @@ This is the frontend service for the Import Voluntary Disclosure service. It pro
 ## Running the service
 ### Service manager
 The whole service can be started with
-sm --start IVD_ALL -r
+### sm --start IVD_ALL -r
 or specifically for only the frontend
-sm --start IMPORT_VOLUNTARY_DISCLOSURE_FRONTEND -r
+### sm --start IMPORT_VOLUNTARY_DISCLOSURE_FRONTEND -r
+
 ### Locally
 sbt run or
 sbt 'run 7950'
