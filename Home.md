@@ -1,25 +1,27 @@
 # Import Voluntary Disclosure Frontend
 
 ## Purpose
-This is the frontend service for the Import Voluntary Disclosure service. It provides user screens to allow users
+This is the frontend service for the Import Voluntary Disclosure service. It provides user screens to allow users to make voluntary disclosure of issues they have noticed with their original import declarations.
 
 ## Running the service
 ### Service manager
 The whole service can be started with
+sm --start IVD_ALL -r
+or specifically for only the frontend
 sm --start IMPORT_VOLUNTARY_DISCLOSURE_FRONTEND -r
 ### Locally
 sbt run or
-sbt 'run 7951'
+sbt 'run 7950'
 
-## Endpoints
-The following endpoints are implemented:
+## Downstream services
+The following downstream services are used:
 
    
-* **GET         /eoriDetails**        
-  endpoint for retrieving Known EORI Details (makes downstream call to MDG SUB09)
+* **Address Lookup Frontend**        
+  used to gather importer and user address details
 
-* **POST        /case**              
-  endpoint for creating a new submission (make downstream call to EIS Create case)
+* **Upscan**              
+  used to allow the upload of files evidencing their disclosure submissions
 
-* **POST        /update-case**              
-  endpoint for creating a new submission (make downstream call to EIS Update case)
+* **Import Voluntary Disclosure Submission**              
+  used to access off-platform endpoint for SUB09 and Create/Update Case
