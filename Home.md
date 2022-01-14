@@ -19,6 +19,8 @@ sbt run or
 
 sbt 'run 7950'
 
+To access the service locally http://localhost:7950/disclose-import-taxes-underpayment
+
 ## Downstream services
 The following downstream services are used:
 
